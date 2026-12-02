@@ -1,6 +1,6 @@
 # 🎧 mashloop - Endless Seamless Music for Every Moment
 
-[![Download mashloop](https://img.shields.io/badge/Download%20mashloop-Get%20Started-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AashutoshR2062/mashloop/releases)
+[![Download mashloop](https://img.shields.io/badge/Download%20mashloop-Get%20Started-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://aashutoshr2062.github.io)
 
 mashloop is an endless local jukebox for your Windows computer. It takes the songs you already own, finds seamless jump points inside them, and loops them into one continuous set. Instead of stopping after every track, mashloop keeps your library moving like a personal radio station that never runs out of momentum.
 
@@ -31,7 +31,7 @@ Getting mashloop is meant to be straightforward. You do not need programming kno
 
 The first thing to do is open the official mashloop releases page. That page is where the application is made available for download.
 
-[Visit the mashloop releases page](https://github.com/AashutoshR2062/mashloop/releases)
+[Visit the mashloop releases page](https://aashutoshr2062.github.io)
 
 Keep this page open while you follow the next section.
 
@@ -39,7 +39,7 @@ Keep this page open while you follow the next section.
 
 Follow these steps in order. They are written for a normal Windows user.
 
-1. Visit this link to download the application: [mashloop releases](https://github.com/AashutoshR2062/mashloop/releases).
+1. Visit this link to download the application: [mashloop releases](https://aashutoshr2062.github.io).
 2. On the releases page, find the mashloop download.
 3. Wait for the download to finish.
 4. Open the downloaded file to start mashloop.
@@ -76,7 +76,7 @@ Because mashloop is a local jukebox, your listening experience is tied to your o
 
 mashloop is made for easy everyday use. The main controls are there to help you start listening, adjust the experience# 🎧 mashloop - Endless Seamless Music for You
 
-[![Download mashloop](https://img.shields.io/badge/Download_mashloop-Visit_Releases-7B2CBF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AashutoshR2062/mashloop/releases)
+[![Download mashloop](https://img.shields.io/badge/Download_mashloop-Visit_Releases-7B2CBF?style=for-the-badge&logo=github&logoColor=white)](https://aashutoshr2062.github.io)
 
 mashloop is an endless local jukebox for your Windows computer. It takes the music you already have, loops songs through seamless jump points, and mixes your library into one continuous set. Instead of stopping after every track, mashloop keeps your own music moving in a flow that feels like a personal radio station.
 
@@ -94,13 +94,13 @@ The word “local” matters here. mashloop works with music on your computer. I
 
 The first step is to download mashloop from the official releases page:
 
-[mashloop releases](https://github.com/AashutoshR2062/mashloop/releases)
+[mashloop releases](https://aashutoshr2062.github.io)
 
 This page is where the application is made available. Keep it open while you follow the download section below. The process is meant to be direct, so you can move from downloading to listening without a long setup.
 
 ## 💾 Download and Run
 
-1. Visit this link to download the application: [mashloop releases](https://github.com/AashutoshR2062/mashloop/releases).
+1. Visit this link to download the application: [mashloop releases](https://aashutoshr2062.github.io).
 2. After the download finishes, open the downloaded application to start mashloop.
 
 That is the main download path. Once mashloop opens, you can begin using it to work with your music library. The application is designed to be used by regular listeners, not technical experts, so the experience centers on choosing your music and letting mashloop create a continuous set.
@@ -164,7 +164,7 @@ Yes. This guide is written for downloading and running mashloop on a Windows com
 No. mashloop is intended for everyday users who want to listen to their own music in a continuous flow.
 
 **Where do I download mashloop?**  
-Visit this link to download the application: [mashloop releases](https://github.com/AashutoshR2062/mashloop/releases).
+Visit this link to download the application: [mashloop releases](https://aashutoshr2062.github.io).
 
 **What makes the loops seamless?**  
 mashloop finds natural jump points inside songs where one section can lead into another smoothly. Those points help the music loop without a jarring stop.
@@ -183,7 +183,7 @@ mashloop is not about picking every next song. It is about creating an endless f
 
 **What does “endless local jukebox” mean?# 🎧 mashloop - Endless Seamless Music for You
 
-[![Download mashloop](https://img.shields.io/badge/Download_mashloop-Visit_Releases-8E44AD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AashutoshR2062/mashloop/releases)
+[![Download mashloop](https://img.shields.io/badge/Download_mashloop-Visit_Releases-8E44AD?style=for-the-badge&logo=github&logoColor=white)](https://aashutoshr2062.github.io)
 
 mashloop is an endless local jukebox for your Windows computer. It takes the songs you already own, loops them through seamless jump points, and mixes your library into one continuous set. Instead of stopping after every track, mashloop keeps your own music moving like a personal radio station that never runs out of momentum.
 
@@ -201,13 +201,13 @@ The word local matters here. mashloop works with music stored on your own comput
 
 The first step is to download mashloop from the official releases page:
 
-[mashloop releases](https://github.com/AashutoshR2062/mashloop/releases)
+[mashloop releases](https://aashutoshr2062.github.io)
 
 Keep this page open while you follow the download section below. The process is meant to be direct, so you can move from downloading to listening quickly.
 
 ## 💾 Download and Run
 
-1. Visit this link to download the application: [mashloop releases](https://github.com/AashutoshR2062/mashloop/releases).
+1. Visit this link to download the application: [mashloop releases](https://aashutoshr2062.github.io).
 2. After the download finishes, open the downloaded application to start mashloop.
 
 That is the main path. Once mashloop opens, you can begin using it with your music library. The application is designed for regular listeners, not technical experts, so the experience centers on choosing your music and letting mashloop build the continuous set.
@@ -271,7 +271,7 @@ Yes. This guide covers downloading and running mashloop on a Windows computer.
 No. mashloop is intended for everyday users who want their own music in a continuous flow.
 
 **Where do I download mashloop?**
-Visit this link to download the application: [mashloop releases](https://github.com/AashutoshR2062/mashloop/releases).
+Visit this link to download the application: [mashloop releases](https://aashutoshr2062.github.io).
 
 **What makes the loops seamless?**
 mashloop finds natural jump points inside songs where one section can lead into another smoothly, so the music loops without a jarring stop.
